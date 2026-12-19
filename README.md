@@ -1,8 +1,9 @@
 # 🦷 Dental Cracks — Dental CAD/CAM Software & Lab Solutions
 
-[![Status](https://img.shields.io/badge/Status-Active%20%26%20Verified-2DD4BF?style=for-the-badge)]()
-[![Support](https://img.shields.io/badge/Remote%20Setup-AnyDesk%2024%2F7-06B6D4?style=for-the-badge)]()
-[![Languages](https://img.shields.io/badge/Languages-7%20Supported-F59E0B?style=for-the-badge)]()
+[![Website](https://img.shields.io/badge/Website-dentalcracks.us-10B981?style=for-the-badge)](https://dentalcracks.us)
+[![Status](https://img.shields.io/badge/Status-Active%20%26%20Verified-2DD4BF?style=for-the-badge)](https://dentalcracks.us)
+[![Support](https://img.shields.io/badge/Remote%20Setup-AnyDesk%2024%2F7-06B6D4?style=for-the-badge)](https://dentalcracks.us)
+[![Languages](https://img.shields.io/badge/Languages-7%20Supported-F59E0B?style=for-the-badge)](https://dentalcracks.us)
 
 **Dental Cracks** is an all-in-one digital platform built for dental technicians, laboratories, and clinics looking for complete CAD/CAM software suites, remote setup, and technical tools.
 
