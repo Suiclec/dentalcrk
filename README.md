@@ -55,7 +55,7 @@ Skip complicated setup errors. Our technical team handles installation and activ
 
 ## 🔗 Links & Community
 
-- 🌐 **Website:** [https://your-site-domain.com](https://your-site-domain.com)
+- 🌐 **Website:** [https://dentalcracks.us](https://dentalcracks.us)
 - 💬 **Discord Community:** [Join our Discord](https://discord.gg/your-invite)
 - 📢 **Telegram Channel:** [Join Telegram](https://t.me/your-channel)
 - 📞 **24/7 Support:** Available directly via the on-site Ticket System & Live Support
